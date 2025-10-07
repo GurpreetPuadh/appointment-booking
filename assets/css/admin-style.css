@@ -1,0 +1,288 @@
+.appointment-booking-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.stat-box {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    border-left: 4px solid #0073aa;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.stat-box h3 {
+    margin: 0 0 10px 0;
+    font-size: 14px;
+    color: #666;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.stat-box p {
+    margin: 0;
+    font-size: 32px;
+    font-weight: bold;
+    color: #0073aa;
+}
+
+.time-range-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    padding: 10px;
+    background: #f9f9f9;
+    border-radius: 4px;
+}
+
+.time-range-row input[type="time"] {
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.remove-time-range {
+    background: #dc3232;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.remove-time-range:hover {
+    background: #b32d2d;
+}
+
+.remove-time-range:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+}
+
+.status-badge {
+    padding: 6px 12px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    display: inline-block;
+}
+
+.status-pending {
+    background: #fff3cd;
+    color: #856404;
+    border: 1px solid #ffeaa7;
+}
+
+.status-confirmed {
+    background: #d1edff;
+    color: #004085;
+    border: 1px solid #b3d7ff;
+}
+
+.status-cancelled {
+    background: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f1b0b7;
+}
+
+.row-actions {
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+}
+
+.row-actions .button {
+    font-size: 12px;
+    padding: 4px 8px;
+    height: auto;
+}
+
+#cancel-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10000;
+}
+
+.cancel-modal-content {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    width: 90%;
+    max-width: 500px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.cancel-modal-content h3 {
+    margin-top: 0;
+    color: #dc3232;
+}
+
+.cancel-modal-content textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-family: inherit;
+}
+
+.cancel-modal-content .button {
+    margin-right: 10px;
+}
+
+.wp-list-table th, .wp-list-table td {
+    padding: 12px;
+    vertical-align: middle;
+}
+
+.wp-list-table th {
+    font-weight: 600;
+}
+
+.form-table th {
+    width: 200px;
+}
+
+.description {
+    font-style: italic;
+    color: #666;
+    margin-top: 5px;
+}
+
+.info-message {
+    background: #f0f8ff;
+    border: 1px solid #b3d7ff;
+    padding: 15px;
+    border-radius: 4px;
+    text-align: center;
+    color: #004085;
+}
+
+.availability-tabs {
+    margin-top: 20px;
+}
+
+.tab-content {
+    display: none;
+    padding: 20px 0;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+.nav-tab-wrapper {
+    margin-bottom: 0;
+    border-bottom: 1px solid #ccc;
+}
+
+.nav-tab {
+    background: #f1f1f1;
+    border: 1px solid #ccc;
+    border-bottom: none;
+    margin-right: 5px;
+    padding: 10px 20px;
+    text-decoration: none;
+    color: #555;
+    font-weight: 600;
+}
+
+.nav-tab-active {
+    background: #fff;
+    border-bottom: 1px solid #fff;
+    margin-bottom: -1px;
+}
+
+.time-range-badge {
+    display: inline-block;
+    background: #0073aa;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 4px;
+    margin: 2px;
+    font-size: 12px;
+}
+
+.availability-tabs .form-table {
+    background: white;
+    padding: 20px;
+    border-radius: 4px;
+    border: 1px solid #ccd0d4;
+}
+
+.availability-tabs .form-table th {
+    width: 200px;
+    padding: 20px 10px 20px 0;
+}
+
+.availability-tabs .form-table td {
+    padding: 15px 10px;
+}
+
+.time-range-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    padding: 10px;
+    background: #f9f9f9;
+    border-radius: 4px;
+    border: 1px solid #e1e1e1;
+}
+
+.time-range-row input[type="time"] {
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+    background: white;
+}
+
+.remove-time-range, .remove-date-specific-range {
+    background: #dc3232;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.remove-time-range:hover, .remove-date-specific-range:hover {
+    background: #b32d2d;
+}
+
+.remove-time-range:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+}
+
+#specific-date {
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.availability-tabs hr {
+    margin: 30px 0;
+    border: none;
+    border-top: 1px solid #ddd;
+}
+
+.availability-tabs h3 {
+    margin-top: 30px;
+    color: #23282d;
+}

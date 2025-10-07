@@ -1,0 +1,40 @@
+
+## Additional Files for GitHub
+
+### File: `.gitignore`
+
+```gitignore
+# WordPress
+/wp-content/
+/node_modules/
+/vendor/
+/.env
+/.DS_Store
+Thumbs.db
+
+# IDE
+/.vscode/
+/.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+/debug.log
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+
+# Local config
+/local-config.php
+/wp-config-local.php
